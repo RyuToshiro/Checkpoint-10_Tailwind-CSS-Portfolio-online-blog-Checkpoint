@@ -10,7 +10,3 @@ Two responsive web pages built with **HTML5** and **Tailwind CSS** utility class
 * Uses Tailwind responsive breakpoints (`sm:`, `md:`) and layout utilities (`flex`, `grid`, `gap`, `p-*`, `mx-auto`) so both pages adapt cleanly across mobile, tablet, and desktop screens.
 * Keeps styling clean and maintainable without external custom stylesheets.
 
-## Files
-* `portfolio.html` — Tailwind CSS personal portfolio page.
-* `blog.html` — Tailwind CSS online blog landing page.
-* `README.md` — Project summary.
