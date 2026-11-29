@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiet Notes — Tech &amp; Design Blog</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-stone-50 text-stone-800 font-sans antialiased">
+
+    <!-- 1. Header Section -->
+    <header class="bg-stone-900 text-white py-4 px-4 sticky top-0 z-10">
+        <div class="max-w-5xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-3">
+            <a href="#" class="text-xl font-bold tracking-tight text-amber-400">QuietNotes.</a>
+            <nav class="flex gap-6 text-sm text-stone-300">
+                <a href="#featured" class="hover:text-white transition">Featured</a>
+                <a href="#categories" class="hover:text-white transition">Categories</a>
+                <a href="#recent" class="hover:text-white transition">Recent</a>
+                <a href="#newsletter" class="hover:text-white transition">Subscribe</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="max-w-5xl mx-auto px-4">
+
+        <!-- Intro Banner -->
+        <section class="py-12 text-center border-b border-stone-200">
+            <h1 class="text-3xl sm:text-4xl font-bold text-stone-900 mb-3">Notes on Code, Design &amp; Simplicity</h1>
+            <p class="text-stone-600 max-w-xl mx-auto">Short, practical essays on building fast websites, clean interfaces, and calm developer workflows.</p>
+        </section>
+
+        <!-- 2. Featured Posts Section -->
+        <section id="featured" class="py-12">
+            <h2 class="text-xl font-bold mb-6">Featured Posts</h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Post 1 -->
+                <article class="bg-white rounded-xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-md transition flex flex-col">
+                    <img src="https://images.pexels.com/photos/270404/pexels-photo-270404.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Clean CSS Layout" class="w-full h-44 object-cover">
+                    <div class="p-5 flex-1 flex flex-col">
+                        <span class="text-xs font-semibold uppercase tracking-wider text-amber-600 mb-1">Frontend</span>
+                        <h3 class="font-bold text-lg mb-2">Why Utility-First CSS Speeds Up Prototyping</h3>
+                        <p class="text-stone-600 text-sm flex-1">
+                            How composing small utility classes directly in HTML keeps stylesheets tiny and layouts consistent.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- Post 2 -->
+                <article class="bg-white rounded-xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-md transition flex flex-col">
+                    <img src="https://images.pexels.com/photos/326503/pexels-photo-326503.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Minimal UI Design" class="w-full h-44 object-cover">
+                    <div class="p-5 flex-1 flex flex-col">
+                        <span class="text-xs font-semibold uppercase tracking-wider text-amber-600 mb-1">UI Design</span>
+                        <h3 class="font-bold text-lg mb-2">Spacing &amp; Hierarchy in Modern Interfaces</h3>
+                        <p class="text-stone-600 text-sm flex-1">
+                            Simple rules for whitespace, font contrast, and card alignment that make any webpage feel polished.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- Post 3 -->
+                <article class="bg-white rounded-xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-md transition flex flex-col">
+                    <img src="https://images.pexels.com/photos/1181244/pexels-photo-1181244.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Backend Architecture" class="w-full h-44 object-cover">
+                    <div class="p-5 flex-1 flex flex-col">
+                        <span class="text-xs font-semibold uppercase tracking-wider text-amber-600 mb-1">Backend</span>
+                        <h3 class="font-bold text-lg mb-2">Structuring Clean APIs with Laravel</h3>
+                        <p class="text-stone-600 text-sm flex-1">
+                            Practical patterns for keeping controllers lean, queries fast, and database schemas predictable.
+                        </p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- 3. Category Section -->
+        <section id="categories" class="py-8 border-t border-stone-200">
+            <h2 class="text-xl font-bold mb-4">Browse by Category</h2>
+            <div class="flex flex-wrap gap-2.5">
+                <a href="#recent" class="bg-amber-100 text-amber-800 hover:bg-amber-200 text-sm font-medium px-4 py-1.5 rounded-full transition">Web Development</a>
+                <a href="#recent" class="bg-stone-200 text-stone-800 hover:bg-stone-300 text-sm font-medium px-4 py-1.5 rounded-full transition">Tailwind CSS</a>
+                <a href="#recent" class="bg-stone-200 text-stone-800 hover:bg-stone-300 text-sm font-medium px-4 py-1.5 rounded-full transition">UI / UX Design</a>
+                <a href="#recent" class="bg-stone-200 text-stone-800 hover:bg-stone-300 text-sm font-medium px-4 py-1.5 rounded-full transition">Cloud &amp; DevOps</a>
+                <a href="#recent" class="bg-stone-200 text-stone-800 hover:bg-stone-300 text-sm font-medium px-4 py-1.5 rounded-full transition">Career &amp; Study</a>
+            </div>
+        </section>
+
+        <!-- 4. Recent Posts Section -->
+        <section id="recent" class="py-10 border-t border-stone-200">
+            <h2 class="text-xl font-bold mb-6">Recent Posts</h2>
+
+            <div class="divide-y divide-stone-200 bg-white rounded-xl border border-stone-200 px-5">
+                <div class="py-4 flex flex-col sm:flex-row sm:justify-between sm:items-center gap-1">
+                    <a href="#" class="font-semibold text-stone-900 hover:text-amber-600 transition">Responsive Grids Made Simple with Flexbox &amp; Grid</a>
+                    <time class="text-xs text-stone-500">November 24, 2026</time>
+                </div>
+                <div class="py-4 flex flex-col sm:flex-row sm:justify-between sm:items-center gap-1">
+                    <a href="#" class="font-semibold text-stone-900 hover:text-amber-600 transition">5 Git Habits That Keep Team Repositories Clean</a>
+                    <time class="text-xs text-stone-500">November 16, 2026</time>
+                </div>
+                <div class="py-4 flex flex-col sm:flex-row sm:justify-between sm:items-center gap-1">
+                    <a href="#" class="font-semibold text-stone-900 hover:text-amber-600 transition">Deploying Static &amp; Full-Stack Apps Without Stress</a>
+                    <time class="text-xs text-stone-500">November 05, 2026</time>
+                </div>
+                <div class="py-4 flex flex-col sm:flex-row sm:justify-between sm:items-center gap-1">
+                    <a href="#" class="font-semibold text-stone-900 hover:text-amber-600 transition">Choosing Readable Color Palettes for Dark &amp; Light Modes</a>
+                    <time class="text-xs text-stone-500">October 28, 2026</time>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Newsletter Subscription Form -->
+        <section id="newsletter" class="py-12">
+            <div class="bg-stone-900 text-white rounded-2xl p-6 sm:p-10 text-center">
+                <h2 class="text-2xl font-bold mb-2">Subscribe to the Weekly Digest</h2>
+                <p class="text-stone-400 text-sm max-w-md mx-auto mb-6">Get new articles on frontend craft and software engineering delivered straight to your inbox.</p>
+
+                <form class="max-w-md mx-auto flex flex-col sm:flex-row gap-3">
+                    <input type="email" placeholder="Enter your email" required class="flex-1 px-4 py-2.5 rounded-lg text-stone-900 focus:outline-none focus:ring-2 focus:ring-amber-400">
+                    <button type="submit" class="bg-amber-500 hover:bg-amber-400 text-stone-900 font-semibold px-6 py-2.5 rounded-lg transition">
+                        Subscribe
+                    </button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 6. Footer -->
+    <footer class="border-t border-stone-200 bg-white py-6 text-sm text-stone-500">
+        <div class="max-w-5xl mx-auto px-4 flex flex-col sm:flex-row justify-between items-center gap-4">
+            <p>&copy; 2026 QuietNotes Blog. All rights reserved.</p>
+            <div class="flex items-center gap-5">
+                <a href="#featured" class="hover:text-stone-900 transition">Featured</a>
+                <a href="#recent" class="hover:text-stone-900 transition">Archive</a>
+                <a href="#" class="hover:text-stone-900 transition" aria-label="GitHub">
+                    <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
