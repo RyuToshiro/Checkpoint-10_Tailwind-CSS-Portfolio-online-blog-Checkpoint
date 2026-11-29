@@ -3,122 +3,178 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Fares Ali — Portfolio</title>
+    <title>Bedjeboudja Fares Ali — Portfolio (Tailwind CSS)</title>
     <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body class="bg-slate-50 text-slate-800 font-sans antialiased">
+<body class="bg-slate-100 text-slate-800 font-sans antialiased">
 
     <!-- 1. Header Section -->
-    <header class="bg-white/90 backdrop-blur border-b border-slate-200 sticky top-0 z-10">
+    <header class="bg-slate-900 text-white sticky top-0 z-20 border-b border-slate-800">
         <div class="max-w-5xl mx-auto px-4 py-4 flex flex-col sm:flex-row justify-between items-center gap-3">
-            <a href="#home" class="text-xl font-bold text-slate-900 tracking-tight">Bedjeboudja Fares Ali</a>
-            <nav class="flex gap-6 text-sm font-medium text-slate-600">
-                <a href="#home" class="hover:text-indigo-600 transition">Home</a>
-                <a href="#skills" class="hover:text-indigo-600 transition">Skills</a>
-                <a href="#projects" class="hover:text-indigo-600 transition">Projects</a>
-                <a href="#contact" class="hover:text-indigo-600 transition">Contact</a>
+            <div>
+                <a href="#home" class="text-xl font-bold tracking-tight text-white">Bedjeboudja Fares Ali</a>
+                <p class="text-xs text-sky-400">Software Engineer &amp; Full-Stack Developer</p>
+            </div>
+            <nav class="flex flex-wrap justify-center gap-5 text-sm font-medium text-slate-300">
+                <a href="#home" class="hover:text-sky-400 transition">Home</a>
+                <a href="#about" class="hover:text-sky-400 transition">About</a>
+                <a href="#skills" class="hover:text-sky-400 transition">Skills</a>
+                <a href="#projects" class="hover:text-sky-400 transition">Projects</a>
+                <a href="#resume" class="hover:text-sky-400 transition">Resume</a>
+                <a href="#contact" class="hover:text-sky-400 transition">Contact</a>
             </nav>
         </div>
     </header>
 
     <!-- 2. Hero Section -->
-    <section id="home" class="relative bg-slate-900 text-white py-24 px-4 text-center bg-cover bg-center" style="background-image: linear-gradient(rgba(15, 23, 42, 0.78), rgba(15, 23, 42, 0.85)), url('https://images.pexels.com/photos/546819/pexels-photo-546819.jpeg?auto=compress&cs=tinysrgb&w=1400');">
-        <div class="max-w-2xl mx-auto">
-            <span class="inline-block bg-indigo-500/20 text-indigo-300 border border-indigo-400/30 text-xs font-semibold px-3 py-1 rounded-full mb-4">
-                Software Engineering &amp; Full-Stack Web
+    <section id="home" class="relative bg-slate-900 text-white py-20 px-4 text-center bg-cover bg-center" style="background-image: linear-gradient(rgba(15, 23, 42, 0.84), rgba(15, 23, 42, 0.92)), url('https://images.pexels.com/photos/546819/pexels-photo-546819.jpeg?auto=compress&cs=tinysrgb&w=1400');">
+        <div class="max-w-3xl mx-auto">
+            <span class="inline-block bg-sky-500/15 text-sky-300 border border-sky-400/30 text-xs font-semibold px-3 py-1 rounded-full mb-4">
+                Full-Stack • Cloud • AI Tools
             </span>
             <h1 class="text-3xl sm:text-5xl font-bold tracking-tight mb-4">
-                Hi, I'm Fares Ali. I build clean, reliable web apps.
+                Bedjeboudja Fares Ali
             </h1>
-            <p class="text-slate-300 text-base sm:text-lg mb-8">
-                Focused on full-stack architecture, responsive interfaces, and practical software solutions.
+            <p class="text-slate-300 text-base sm:text-lg max-w-2xl mx-auto mb-8">
+                I build real-world, production-style web applications from database design to cloud deployment.
             </p>
-            <a href="#projects" class="inline-block bg-indigo-600 hover:bg-indigo-500 text-white font-medium px-6 py-3 rounded-lg transition">
-                View My Work
-            </a>
+            <div class="flex flex-wrap justify-center gap-3">
+                <a href="#projects" class="bg-sky-500 hover:bg-sky-400 text-slate-950 font-semibold px-6 py-3 rounded-lg transition">
+                    Explore Projects
+                </a>
+                <a href="#contact" class="bg-slate-800 hover:bg-slate-700 text-white font-medium px-6 py-3 rounded-lg border border-slate-700 transition">
+                    Contact Me
+                </a>
+            </div>
         </div>
     </section>
 
-    <main class="max-w-5xl mx-auto px-4">
+    <main class="max-w-5xl mx-auto px-4 py-12 space-y-12">
+
+        <!-- About & Media Embeds -->
+        <section id="about" class="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200 shadow-sm">
+            <h2 class="text-2xl font-bold text-slate-900 pb-3 mb-4 border-b border-slate-100">About Me</h2>
+            <p class="text-slate-600 leading-relaxed mb-6">
+                Software Engineering student at the University of Abou Bekr Belkaïd, Tlemcen. Passionate about Full-Stack Development, Cloud Computing, and AI-assisted tools.
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-start">
+                <div class="md:col-span-2">
+                    <h3 class="text-sm font-bold uppercase tracking-wider text-slate-500 mb-2">L's First Scene (Death Note)</h3>
+                    <iframe class="w-full h-64 rounded-xl border border-slate-200" src="https://www.youtube.com/embed/kagjy20U5QM" title="L's First Scene" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+                <div>
+                    <h3 class="text-sm font-bold uppercase tracking-wider text-slate-500 mb-2">Audio Widget</h3>
+                    <iframe class="w-full h-52 rounded-xl border border-slate-200" src="https://www.myinstants.com/instant/half-life-greetings-39026/embed/" frameborder="0" scrolling="no"></iframe>
+                </div>
+            </div>
+        </section>
 
         <!-- 3. Skills Section -->
-        <section id="skills" class="py-16">
-            <h2 class="text-2xl font-bold text-center mb-2">Core Skills</h2>
-            <p class="text-slate-500 text-center text-sm mb-8">Technologies I work with daily</p>
+        <section id="skills" class="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200 shadow-sm">
+            <h2 class="text-2xl font-bold text-slate-900 pb-3 mb-6 border-b border-slate-100">Core Skills</h2>
 
-            <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 text-center">
-                <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm font-semibold text-slate-700">HTML5 &amp; CSS3</div>
-                <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm font-semibold text-slate-700">Tailwind &amp; Bootstrap</div>
-                <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm font-semibold text-slate-700">JavaScript &amp; React</div>
-                <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm font-semibold text-slate-700">PHP &amp; Laravel</div>
-                <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm font-semibold text-slate-700">PostgreSQL &amp; MySQL</div>
-                <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm font-semibold text-slate-700">AWS S3 Cloud</div>
-                <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm font-semibold text-slate-700">Git &amp; GitHub</div>
-                <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm font-semibold text-slate-700">UI Prototyping</div>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div class="p-4 rounded-xl bg-slate-50 border border-slate-200">
+                    <h3 class="font-bold text-slate-900 mb-1">Languages</h3>
+                    <p class="text-sm text-slate-600">PHP, JavaScript, Java, SQL</p>
+                </div>
+                <div class="p-4 rounded-xl bg-slate-50 border border-slate-200">
+                    <h3 class="font-bold text-slate-900 mb-1">Frameworks</h3>
+                    <p class="text-sm text-slate-600">Laravel, React, Node.js</p>
+                </div>
+                <div class="p-4 rounded-xl bg-slate-50 border border-slate-200">
+                    <h3 class="font-bold text-slate-900 mb-1">Tools &amp; Cloud</h3>
+                    <p class="text-sm text-slate-600">AWS S3, MySQL, PostgreSQL, Git &amp; GitHub</p>
+                </div>
             </div>
         </section>
 
         <!-- 4. Projects Section -->
-        <section id="projects" class="py-12 border-t border-slate-200">
-            <h2 class="text-2xl font-bold text-center mb-2">Featured Projects</h2>
-            <p class="text-slate-500 text-center text-sm mb-8">Selected academic and web development builds</p>
+        <section id="projects" class="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200 shadow-sm">
+            <h2 class="text-2xl font-bold text-slate-900 pb-3 mb-6 border-b border-slate-100">Featured Projects</h2>
 
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-                <!-- Project 1 -->
-                <article class="bg-white rounded-xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition flex flex-col">
-                    <img src="https://images.pexels.com/photos/1181671/pexels-photo-1181671.jpeg?auto=compress&cs=tinysrgb&w=800" alt="EMS Tlemcen Dashboard" class="w-full h-44 object-cover">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Project 1: EMS Tlemcen -->
+                <article class="rounded-xl border border-slate-200 overflow-hidden bg-slate-50 flex flex-col">
+                    <img src="https://images.pexels.com/photos/1181671/pexels-photo-1181671.jpeg?auto=compress&cs=tinysrgb&w=800" alt="EMS Tlemcen Exam Management System" class="w-full h-44 object-cover">
                     <div class="p-5 flex-1 flex flex-col">
-                        <h3 class="font-bold text-lg mb-2">EMS Tlemcen</h3>
-                        <p class="text-slate-600 text-sm flex-1">
-                            University exam management platform automating scheduling, role portals, and PDF convocations.
+                        <h3 class="font-bold text-lg text-slate-900 mb-2">1. EMS Tlemcen (Exam Management System)</h3>
+                        <p class="text-sm text-slate-600 mb-3 flex-1">
+                            Web platform developed for the University of Tlemcen to streamline exam scheduling, role portals, and automated PDF convocation generation.
                         </p>
+                        <p class="text-xs font-medium text-slate-500 mb-3">Tech Stack: React, Laravel, PostgreSQL</p>
+                        <a href="https://github.com/RyuToshiro/Project-EMS-Tlemcen-SourceCode" target="_blank" class="text-sm font-semibold text-sky-600 hover:text-sky-500 transition">
+                            GitHub Repository &rarr;
+                        </a>
                     </div>
                 </article>
 
-                <!-- Project 2 -->
-                <article class="bg-white rounded-xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition flex flex-col">
-                    <img src="https://images.pexels.com/photos/590493/pexels-photo-590493.jpeg?auto=compress&cs=tinysrgb&w=800" alt="University Digital Library" class="w-full h-44 object-cover">
+                <!-- Project 2: UDLP -->
+                <article class="rounded-xl border border-slate-200 overflow-hidden bg-slate-50 flex flex-col">
+                    <img src="https://images.pexels.com/photos/590493/pexels-photo-590493.jpeg?auto=compress&cs=tinysrgb&w=800" alt="UDLP University Digital Library Platform" class="w-full h-44 object-cover">
                     <div class="p-5 flex-1 flex flex-col">
-                        <h3 class="font-bold text-lg mb-2">UDLP Digital Library</h3>
-                        <p class="text-slate-600 text-sm flex-1">
-                            Cloud-hosted digital library built with Laravel, AWS S3 storage, and an AI study assistant.
+                        <h3 class="font-bold text-lg text-slate-900 mb-2">2. UDLP (University Digital Library Platform)</h3>
+                        <p class="text-sm text-slate-600 mb-3 flex-1">
+                            Cloud-based digital library with AWS S3 storage and an AI conversational assistant.
                         </p>
-                    </div>
-                </article>
-
-                <!-- Project 3 -->
-                <article class="bg-white rounded-xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition flex flex-col">
-                    <img src="https://images.pexels.com/photos/196644/pexels-photo-196644.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Responsive Store UI" class="w-full h-44 object-cover">
-                    <div class="p-5 flex-1 flex flex-col">
-                        <h3 class="font-bold text-lg mb-2">Wammy &amp; Case Store</h3>
-                        <p class="text-slate-600 text-sm flex-1">
-                            Responsive storefront landing page crafted with modern grid layouts and clean typography.
-                        </p>
+                        <p class="text-xs font-medium text-slate-500 mb-3">Tech Stack: Laravel, MySQL, AWS S3, ElevenLabs API</p>
+                        <a href="https://github.com/RyuToshiro/udlp" target="_blank" class="text-sm font-semibold text-sky-600 hover:text-sky-500 transition">
+                            GitHub Repository &rarr;
+                        </a>
                     </div>
                 </article>
             </div>
         </section>
 
-        <!-- 5. Contact Form -->
-        <section id="contact" class="py-14 border-t border-slate-200">
-            <div class="max-w-lg mx-auto bg-white p-6 sm:p-8 rounded-2xl border border-slate-200 shadow-sm">
-                <h2 class="text-2xl font-bold text-center mb-1">Get In Touch</h2>
-                <p class="text-slate-500 text-center text-sm mb-6">Have a project or question? Drop a quick message.</p>
+        <!-- Resume / Education -->
+        <section id="resume" class="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200 shadow-sm">
+            <h2 class="text-2xl font-bold text-slate-900 pb-3 mb-4 border-b border-slate-100">Education</h2>
 
-                <form class="space-y-4">
+            <div class="overflow-x-auto">
+                <table class="w-full text-left border-collapse text-sm">
+                    <thead>
+                        <tr class="bg-slate-100 text-slate-700 border-b border-slate-200">
+                            <th class="py-3 px-4 font-semibold">Degree</th>
+                            <th class="py-3 px-4 font-semibold">Institution</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-slate-200 text-slate-600">
+                        <tr>
+                            <td class="py-3 px-4 font-medium text-slate-800">Master 1 in Software Engineering</td>
+                            <td class="py-3 px-4">University of Abou Bekr Belkaïd, Tlemcen</td>
+                        </tr>
+                        <tr>
+                            <td class="py-3 px-4 font-medium text-slate-800">Bachelor's Degree in Computer Science</td>
+                            <td class="py-3 px-4">University of Abou Bekr Belkaïd, Tlemcen</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- 5. Contact Form -->
+        <section id="contact" class="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200 shadow-sm">
+            <div class="max-w-xl mx-auto">
+                <h2 class="text-2xl font-bold text-slate-900 text-center mb-1">Contact Me</h2>
+                <p class="text-sm text-slate-500 text-center mb-6">
+                    Email: <a href="mailto:fares.work.ali@gmail.com" class="text-sky-600 hover:underline">fares.work.ali@gmail.com</a>
+                </p>
+
+                <form action="#" method="post" class="space-y-4">
                     <div>
                         <label for="name" class="block text-sm font-medium text-slate-700 mb-1">Name</label>
-                        <input type="text" id="name" placeholder="Your name" required class="w-full px-3.5 py-2 border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                        <input type="text" id="name" name="name" required class="w-full px-3.5 py-2 border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-sky-500">
                     </div>
                     <div>
                         <label for="email" class="block text-sm font-medium text-slate-700 mb-1">Email</label>
-                        <input type="email" id="email" placeholder="you@example.com" required class="w-full px-3.5 py-2 border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                        <input type="email" id="email" name="email" required class="w-full px-3.5 py-2 border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-sky-500">
                     </div>
                     <div>
                         <label for="message" class="block text-sm font-medium text-slate-700 mb-1">Message</label>
-                        <textarea id="message" rows="4" placeholder="Write your message..." required class="w-full px-3.5 py-2 border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500"></textarea>
+                        <textarea id="message" name="message" rows="4" required class="w-full px-3.5 py-2 border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-sky-500"></textarea>
                     </div>
-                    <button type="submit" class="w-full bg-slate-900 hover:bg-indigo-600 text-white font-medium py-2.5 rounded-lg transition">
+                    <button type="submit" class="w-full bg-slate-900 hover:bg-sky-600 text-white font-semibold py-2.5 rounded-lg transition">
                         Send Message
                     </button>
                 </form>
@@ -128,10 +184,11 @@
     </main>
 
     <!-- 6. Footer -->
-    <footer class="bg-slate-900 text-slate-400 py-6 mt-8">
+    <footer class="bg-slate-900 text-slate-400 py-6">
         <div class="max-w-5xl mx-auto px-4 flex flex-col sm:flex-row justify-between items-center gap-4 text-sm">
             <p>&copy; 2026 Bedjeboudja Fares Ali. All rights reserved.</p>
-            <div class="flex gap-5">
+            <div class="flex items-center gap-5">
+                <a href="#home" class="hover:text-sky-400 transition">Back to top &uarr;</a>
                 <a href="https://github.com/RyuToshiro" target="_blank" class="hover:text-white transition" aria-label="GitHub">
                     <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
                 </a>
