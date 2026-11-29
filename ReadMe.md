@@ -10,3 +10,6 @@ Two responsive web pages built with **HTML5** and **Tailwind CSS** utility class
 * Uses Tailwind responsive breakpoints (`sm:`, `md:`) and layout utilities (`flex`, `grid`, `gap`, `p-*`, `mx-auto`) so both pages adapt cleanly across mobile, tablet, and desktop screens.
 * Keeps styling clean and maintainable without external custom stylesheets.
 
+---------------------
+Student - B.Fares Ali
+MSc Computer Science — Software Engineering · GOMYCODE / Woolf
