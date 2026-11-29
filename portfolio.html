@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fares Ali — Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased">
+
+    <!-- 1. Header Section -->
+    <header class="bg-white/90 backdrop-blur border-b border-slate-200 sticky top-0 z-10">
+        <div class="max-w-5xl mx-auto px-4 py-4 flex flex-col sm:flex-row justify-between items-center gap-3">
+            <a href="#home" class="text-xl font-bold text-slate-900 tracking-tight">Bedjeboudja Fares Ali</a>
+            <nav class="flex gap-6 text-sm font-medium text-slate-600">
+                <a href="#home" class="hover:text-indigo-600 transition">Home</a>
+                <a href="#skills" class="hover:text-indigo-600 transition">Skills</a>
+                <a href="#projects" class="hover:text-indigo-600 transition">Projects</a>
+                <a href="#contact" class="hover:text-indigo-600 transition">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 2. Hero Section -->
+    <section id="home" class="relative bg-slate-900 text-white py-24 px-4 text-center bg-cover bg-center" style="background-image: linear-gradient(rgba(15, 23, 42, 0.78), rgba(15, 23, 42, 0.85)), url('https://images.pexels.com/photos/546819/pexels-photo-546819.jpeg?auto=compress&cs=tinysrgb&w=1400');">
+        <div class="max-w-2xl mx-auto">
+            <span class="inline-block bg-indigo-500/20 text-indigo-300 border border-indigo-400/30 text-xs font-semibold px-3 py-1 rounded-full mb-4">
+                Software Engineering &amp; Full-Stack Web
+            </span>
+            <h1 class="text-3xl sm:text-5xl font-bold tracking-tight mb-4">
+                Hi, I'm Fares Ali. I build clean, reliable web apps.
+            </h1>
+            <p class="text-slate-300 text-base sm:text-lg mb-8">
+                Focused on full-stack architecture, responsive interfaces, and practical software solutions.
+            </p>
+            <a href="#projects" class="inline-block bg-indigo-600 hover:bg-indigo-500 text-white font-medium px-6 py-3 rounded-lg transition">
+                View My Work
+            </a>
+        </div>
+    </section>
+
+    <main class="max-w-5xl mx-auto px-4">
+
+        <!-- 3. Skills Section -->
+        <section id="skills" class="py-16">
+            <h2 class="text-2xl font-bold text-center mb-2">Core Skills</h2>
+            <p class="text-slate-500 text-center text-sm mb-8">Technologies I work with daily</p>
+
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 text-center">
+                <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm font-semibold text-slate-700">HTML5 &amp; CSS3</div>
+                <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm font-semibold text-slate-700">Tailwind &amp; Bootstrap</div>
+                <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm font-semibold text-slate-700">JavaScript &amp; React</div>
+                <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm font-semibold text-slate-700">PHP &amp; Laravel</div>
+                <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm font-semibold text-slate-700">PostgreSQL &amp; MySQL</div>
+                <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm font-semibold text-slate-700">AWS S3 Cloud</div>
+                <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm font-semibold text-slate-700">Git &amp; GitHub</div>
+                <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm font-semibold text-slate-700">UI Prototyping</div>
+            </div>
+        </section>
+
+        <!-- 4. Projects Section -->
+        <section id="projects" class="py-12 border-t border-slate-200">
+            <h2 class="text-2xl font-bold text-center mb-2">Featured Projects</h2>
+            <p class="text-slate-500 text-center text-sm mb-8">Selected academic and web development builds</p>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Project 1 -->
+                <article class="bg-white rounded-xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition flex flex-col">
+                    <img src="https://images.pexels.com/photos/1181671/pexels-photo-1181671.jpeg?auto=compress&cs=tinysrgb&w=800" alt="EMS Tlemcen Dashboard" class="w-full h-44 object-cover">
+                    <div class="p-5 flex-1 flex flex-col">
+                        <h3 class="font-bold text-lg mb-2">EMS Tlemcen</h3>
+                        <p class="text-slate-600 text-sm flex-1">
+                            University exam management platform automating scheduling, role portals, and PDF convocations.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- Project 2 -->
+                <article class="bg-white rounded-xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition flex flex-col">
+                    <img src="https://images.pexels.com/photos/590493/pexels-photo-590493.jpeg?auto=compress&cs=tinysrgb&w=800" alt="University Digital Library" class="w-full h-44 object-cover">
+                    <div class="p-5 flex-1 flex flex-col">
+                        <h3 class="font-bold text-lg mb-2">UDLP Digital Library</h3>
+                        <p class="text-slate-600 text-sm flex-1">
+                            Cloud-hosted digital library built with Laravel, AWS S3 storage, and an AI study assistant.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- Project 3 -->
+                <article class="bg-white rounded-xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition flex flex-col">
+                    <img src="https://images.pexels.com/photos/196644/pexels-photo-196644.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Responsive Store UI" class="w-full h-44 object-cover">
+                    <div class="p-5 flex-1 flex flex-col">
+                        <h3 class="font-bold text-lg mb-2">Wammy &amp; Case Store</h3>
+                        <p class="text-slate-600 text-sm flex-1">
+                            Responsive storefront landing page crafted with modern grid layouts and clean typography.
+                        </p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- 5. Contact Form -->
+        <section id="contact" class="py-14 border-t border-slate-200">
+            <div class="max-w-lg mx-auto bg-white p-6 sm:p-8 rounded-2xl border border-slate-200 shadow-sm">
+                <h2 class="text-2xl font-bold text-center mb-1">Get In Touch</h2>
+                <p class="text-slate-500 text-center text-sm mb-6">Have a project or question? Drop a quick message.</p>
+
+                <form class="space-y-4">
+                    <div>
+                        <label for="name" class="block text-sm font-medium text-slate-700 mb-1">Name</label>
+                        <input type="text" id="name" placeholder="Your name" required class="w-full px-3.5 py-2 border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                    </div>
+                    <div>
+                        <label for="email" class="block text-sm font-medium text-slate-700 mb-1">Email</label>
+                        <input type="email" id="email" placeholder="you@example.com" required class="w-full px-3.5 py-2 border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                    </div>
+                    <div>
+                        <label for="message" class="block text-sm font-medium text-slate-700 mb-1">Message</label>
+                        <textarea id="message" rows="4" placeholder="Write your message..." required class="w-full px-3.5 py-2 border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500"></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-slate-900 hover:bg-indigo-600 text-white font-medium py-2.5 rounded-lg transition">
+                        Send Message
+                    </button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 6. Footer -->
+    <footer class="bg-slate-900 text-slate-400 py-6 mt-8">
+        <div class="max-w-5xl mx-auto px-4 flex flex-col sm:flex-row justify-between items-center gap-4 text-sm">
+            <p>&copy; 2026 Bedjeboudja Fares Ali. All rights reserved.</p>
+            <div class="flex gap-5">
+                <a href="https://github.com/RyuToshiro" target="_blank" class="hover:text-white transition" aria-label="GitHub">
+                    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                </a>
+                <a href="mailto:fares.work.ali@gmail.com" class="hover:text-white transition" aria-label="Email">
+                    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
